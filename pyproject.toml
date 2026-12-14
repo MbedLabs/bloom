@@ -53,9 +53,9 @@ ci = [
     "isort==9.0.2",
     "bandit==1.9.4",
     "pip-audit==2.10.1",
-    "budtestlibrary==1.2.0",
-    "bud-runner==1.2.0",
-    "playwright==1.64.1",
+    "budtestlibrary==1.3.0",
+    "bud-runner==1.3.0",
+    "playwright==1.65.2",
 ]
 image = [
     "supervisor==4.3.0",
