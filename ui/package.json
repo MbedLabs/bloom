@@ -39,7 +39,7 @@
     "@tiptap/starter-kit": "^3.33.1",
     "@types/dagre": "^0.7.54",
     "@xyflow/react": "^12.12.1",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "dagre": "^0.8.5",
     "date-fns": "^3.0.0",
     "lowlight": "^3.3.0",
